@@ -22,6 +22,7 @@ public class Plate {
     public void addFood(int food) {
         if (this.food + food > capacity) {
             this.food = capacity;
+            return;
         }
         this.food += food;
     }

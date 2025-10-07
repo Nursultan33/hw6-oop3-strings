@@ -12,6 +12,9 @@ public class CatMainApplication {
             cats[i].eat(plate);
             System.out.println("Кот "+ cats[i].getName() + " сыт? " + cats[i].getFullness());
         }
+        System.out.println(plate.getFood());
+        plate.addFood(20);
+        System.out.println(plate.getFood());
 
     }
 }
